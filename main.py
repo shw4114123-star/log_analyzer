@@ -8,4 +8,5 @@ from reporter import *
 
 # print(path_to_the_file("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
 # print(check_ip("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
-print(port_sensitive("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
+# print(port_sensitive("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
+# print(large_packet("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
