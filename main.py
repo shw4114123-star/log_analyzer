@@ -1,0 +1,9 @@
+from reader import *
+from config import *
+from checks import *
+from analyzer import *
+from reporter import *
+
+
+
+print(path_to_the_file("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
