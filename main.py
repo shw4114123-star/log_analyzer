@@ -11,3 +11,4 @@ from reporter import *
 # print(port_sensitive("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
 # print(large_packet("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
 # print(large_or_normal("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
+print(amount_ip("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
