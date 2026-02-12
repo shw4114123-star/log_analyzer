@@ -15,3 +15,4 @@ from reporter import *
 # print(amount_ip("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
 # print(port_protocol("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
 # print(dict_suspicions("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))
+# print(filtering_suspicions("C:/Users/user/PycharmProjects/project_log_analyzer/network_traffic.log"))

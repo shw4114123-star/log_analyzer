@@ -7,10 +7,14 @@ def dict_suspicions(path):
     night = {night[1]:"NIGHT_ACTIVITY" for night in night_activity(path)}
     listi = [ip,port,packet,night]
     dicti = {}
-    for i in listi:
-        for y,z in i.items():
-            if y not in dicti:
-                dicti[y] = []
-            dicti[y].append(z)
+    for dict1 in listi:
+        for key,value in dict1.items():
+            if key not in dicti:
+                dicti[key] = []
+            dicti[key].append(value)
     return dicti
 
+def filtering_suspicions(path):
+    dicti = dict_suspicions(path)
+    dicti2 = {key:value for key,value in dicti.items() if len(value)>2}
+    return dicti2
